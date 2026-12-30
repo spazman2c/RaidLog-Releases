@@ -1,11 +1,13 @@
-# Raid Log
+# Raid Log Launcher
 
-Download the launcher for your computer, then sign in with your issued Raid Log account. **Install** downloads the game. Choose **Play** to go straight to character selection.
+Choose your launcher below. Sign in to Raid Log and select **Install** to download the game. When the download finishes, select **Play** to go to character selection.
 
 - [macOS 13 or later · Apple silicon](https://github.com/spazman2c/RaidLog-Releases/releases/latest/download/Raid-Log-Launcher-macOS-arm64.zip) — unzip and move Raid Log Launcher to Applications.
-- [Windows x64](https://github.com/spazman2c/RaidLog-Releases/releases/latest/download/Raid-Log-Launcher-Windows-x64.exe) — save the launcher in a folder you want to keep and open it there.
+- [Windows x64](https://github.com/spazman2c/RaidLog-Releases/releases/latest/download/Raid-Log-Launcher-Windows-x64.exe) — save the launcher in a folder you want to keep.
 
-**Keep me signed in** saves a password account’s session on this device for up to 24 hours. Sign out in **Game options**. Maincloud and Local use separate accounts. Local requires a running development server.
+**If Windows Security blocks the download**, leave it blocked. Keep Defender on. Please share the threat name and launcher version with support so we can investigate. You can find the threat name in **Windows Security → Virus & threat protection → Protection history**.
+
+**Keep me signed in** remembers this device and public IP for up to 30 days. Sign in again if your IP changes. Staff must verify access again when returning to the game. Sign out in **Game options**. All players connect to Maincloud.
 
 **Already using launcher 0.1.0 or 0.1.1?** Download the launcher above once and replace your old shortcut or app. Your installed game stays in place. Starting with 0.1.2, the launcher downloads its own updates automatically. Choose **Restart launcher** to use an update immediately, or open your usual shortcut next time.
 
@@ -13,4 +15,4 @@ Choose **Update** for a new game version. If a release arrives while you play, t
 
 These are early access builds. The Mac apps are signed locally and have not been notarized. The Windows binaries do not have a publisher certificate. Your operating system may warn you or block launch. Download only from these official releases and respect security detections.
 
-[Release notes and checksums](https://github.com/spazman2c/RaidLog-Releases/releases/latest)
+[Launcher checksums](https://github.com/spazman2c/RaidLog-Releases/releases/latest/download/SHA256SUMS.txt)
