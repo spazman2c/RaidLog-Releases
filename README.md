@@ -7,7 +7,9 @@ Choose your launcher below. Sign in to Raid Log and select **Install** to downlo
 
 **If Windows Security blocks the download**, leave it blocked. Keep Defender on. Please share the threat name and launcher version with support so we can investigate. You can find the threat name in **Windows Security → Virus & threat protection → Protection history**.
 
-**Keep me signed in** remembers this device and public IP for up to 30 days. Sign in again if your IP changes. Staff must verify access again when returning to the game. Sign out in **Game options**. All players connect to Maincloud.
+**Keep me signed in** remembers this device and public IP for up to 30 days. Sign in again if your IP changes. To switch accounts, exit the game and select **Log out** below your name in the top right. All players connect to Maincloud.
+
+**Friends online** shows which friends are in the game and which characters they’re playing. Use the arrows below the artwork to browse locations, or open **Patch notes** to read the latest changes.
 
 **Already using launcher 0.1.0 or 0.1.1?** Download the launcher above once and replace your old shortcut or app. Your installed game stays in place. Starting with 0.1.2, the launcher downloads its own updates automatically. Choose **Restart launcher** to use an update immediately, or open your usual shortcut next time.
 
